@@ -1,0 +1,5 @@
+Episode 0511 notes:
+- Use Git Bash for commands
+- Use VS Code for editing
+- Show before and after states
+- Explain when each command should be used
